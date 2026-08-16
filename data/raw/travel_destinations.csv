@@ -1,0 +1,107 @@
+destination,country,state,type,sub_type,avg_budget_per_day_inr,min_days,max_days,crowd_level,best_season,temperature_category,good_for,visa_required
+Goa,India,Goa,Beach,Relaxing,3000,3,5,High,Nov-Feb,Warm,"Couples, Friends",No
+Manali,India,Himachal Pradesh,Mountain,Adventure,2500,4,6,Medium,Oct-Feb,Cold,"Friends, Solo",No
+Bali,Indonesia,-,Beach,Relaxing,5000,5,7,High,Apr-Oct,Warm,Couples,Yes
+Leh-Ladakh,India,Ladakh,Mountain,Adventure,3500,6,10,Medium,Jun-Sep,Cold,"Friends, Solo",No
+Dubai,UAE,Dubai,City,Luxury,8000,3,5,High,Nov-Mar,Hot,"Couples, Friends",Yes
+Kerala,India,Kerala,Beach,Relaxing,3000,4,7,Medium,Sep-Mar,Warm,"Couples, Family",No
+Paris,France,-,City,Relaxing,10000,4,6,High,Apr-Jun,Mild,Couples,Yes
+Maldives,Maldives,-,Beach,Luxury,12000,3,5,Low,Nov-Apr,Warm,Couples,Yes
+Rishikesh,India,Uttarakhand,Mountain,Adventure,2000,2,4,Medium,Sep-Nov,Mild,"Solo, Friends",No
+Singapore,Singapore,-,City,Luxury,9000,3,5,High,Feb-Apr,Warm,"Couples, Family",Yes
+Shimla,India,Himachal Pradesh,Mountain,Relaxing,2200,3,5,High,Oct-Feb,Cold,"Couples, Family",No
+Darjeeling,India,West Bengal,Mountain,Relaxing,2000,3,5,Medium,Mar-May,Cold,"Couples, Solo",No
+Mussoorie,India,Uttarakhand,Mountain,Relaxing,2300,2,4,High,Mar-Jun,Cold,"Couples, Family",No
+Ooty,India,Tamil Nadu,Mountain,Relaxing,1800,3,5,High,Oct-Jun,Mild,"Family, Couples",No
+Coorg,India,Karnataka,Mountain,Relaxing,3000,3,5,Medium,Oct-Mar,Mild,"Couples, Family",No
+Spiti Valley,India,Himachal Pradesh,Mountain,Adventure,3000,7,12,Low,Jun-Sep,Cold,"Solo, Friends",No
+Auli,India,Uttarakhand,Mountain,Adventure,2800,3,5,Low,Jan-Mar,Cold,"Friends, Solo",No
+Kodaikanal,India,Tamil Nadu,Mountain,Relaxing,1800,3,5,Medium,Oct-Mar,Mild,"Couples, Family",No
+Munnar,India,Kerala,Mountain,Relaxing,2500,3,5,Medium,Sep-Mar,Mild,"Couples, Family",No
+Tawang,India,Arunachal Pradesh,Mountain,Adventure,2500,5,8,Low,Apr-Oct,Cold,"Solo, Friends",No
+Andaman Islands,India,Andaman & Nicobar,Beach,Adventure,5000,5,8,Medium,Oct-May,Warm,"Couples, Friends",No
+Varkala,India,Kerala,Beach,Relaxing,2000,3,5,Medium,Nov-Mar,Warm,"Solo, Couples",No
+Pondicherry,India,Puducherry,Beach,Relaxing,2000,3,5,Medium,Oct-Mar,Warm,"Couples, Solo",No
+Puri,India,Odisha,Beach,Spiritual,1500,2,4,High,Oct-Mar,Warm,"Family, Couples",No
+Diu,India,Diu,Beach,Relaxing,1800,2,4,Low,Oct-Mar,Warm,"Friends, Couples",No
+Tarkarli,India,Maharashtra,Beach,Adventure,2000,3,5,Low,Oct-Mar,Warm,"Friends, Couples",No
+Kovalam,India,Kerala,Beach,Relaxing,2500,3,5,Medium,Sep-Mar,Warm,"Couples, Solo",No
+Lakshadweep,India,Lakshadweep,Beach,Luxury,8000,4,7,Low,Oct-May,Warm,"Couples, Friends",No
+Agra,India,Uttar Pradesh,Heritage,Cultural,2000,2,3,High,Oct-Mar,Moderate,"Family, Couples",No
+Jaipur,India,Rajasthan,Heritage,Cultural,2500,3,5,High,Oct-Mar,Hot,"Family, Couples",No
+Hampi,India,Karnataka,Heritage,Cultural,1500,3,5,Low,Oct-Mar,Hot,"Solo, Couples",No
+Udaipur,India,Rajasthan,Heritage,Luxury,3500,3,5,Medium,Oct-Mar,Moderate,"Couples, Family",No
+Jodhpur,India,Rajasthan,Heritage,Cultural,2000,2,4,Medium,Oct-Mar,Hot,"Family, Solo",No
+Mysore,India,Karnataka,Heritage,Cultural,2000,2,4,High,Oct-Mar,Moderate,"Family, Couples",No
+Amritsar,India,Punjab,Heritage,Spiritual,1500,2,3,High,Oct-Mar,Cold,"Family, Solo",No
+Khajuraho,India,Madhya Pradesh,Heritage,Cultural,1800,2,3,Low,Oct-Mar,Moderate,"Couples, Solo",No
+Ajanta-Ellora,India,Maharashtra,Heritage,Cultural,1800,2,3,Medium,Oct-Mar,Hot,"Family, Solo",No
+Pushkar,India,Rajasthan,Heritage,Spiritual,1500,2,4,Medium,Oct-Mar,Hot,"Solo, Friends",No
+Jim Corbett,India,Uttarakhand,Forest,Wildlife,3500,3,5,Medium,Nov-Jun,Moderate,"Family, Friends",No
+Ranthambore,India,Rajasthan,Forest,Wildlife,4000,3,5,Medium,Oct-Apr,Hot,"Family, Friends",No
+Kaziranga,India,Assam,Forest,Wildlife,3000,3,5,Low,Nov-Apr,Moderate,"Family, Solo",No
+Sundarbans,India,West Bengal,Forest,Adventure,2500,3,5,Low,Sep-Mar,Moderate,"Friends, Solo",No
+Bandhavgarh,India,Madhya Pradesh,Forest,Wildlife,3500,3,5,Low,Oct-Jun,Hot,"Family, Friends",No
+Jaisalmer,India,Rajasthan,Desert,Adventure,2500,3,5,Medium,Oct-Mar,Hot,"Friends, Couples",No
+Rann of Kutch,India,Gujarat,Desert,Cultural,2000,2,4,Medium,Nov-Feb,Moderate,"Family, Couples",No
+Mumbai,India,Maharashtra,City,Cultural,3500,3,5,High,Nov-Feb,Warm,"Friends, Solo",No
+Delhi,India,Delhi,City,Cultural,2500,3,5,High,Oct-Mar,Moderate,"Family, Couples",No
+Bangalore,India,Karnataka,City,Relaxing,3000,2,4,High,All Year,Mild,"Friends, Solo",No
+Kolkata,India,West Bengal,City,Cultural,2000,2,4,High,Oct-Mar,Moderate,"Family, Solo",No
+Hyderabad,India,Telangana,City,Cultural,2500,2,4,High,Oct-Mar,Hot,"Family, Friends",No
+Bangkok,Thailand,-,City,Cultural,4000,4,7,High,Nov-Apr,Hot,"Friends, Solo",Yes
+Phuket,Thailand,-,Beach,Relaxing,5000,5,8,High,Nov-Apr,Warm,"Couples, Friends",Yes
+Chiang Mai,Thailand,-,City,Cultural,3000,4,6,Medium,Nov-Apr,Mild,"Solo, Friends",Yes
+Krabi,Thailand,-,Beach,Adventure,4500,4,7,Medium,Nov-Apr,Warm,"Couples, Friends",Yes
+Ho Chi Minh City,Vietnam,-,City,Cultural,3000,3,5,High,Dec-Apr,Hot,"Solo, Friends",Yes
+Hanoi,Vietnam,-,City,Cultural,2500,3,5,Medium,Oct-Apr,Mild,"Solo, Friends",Yes
+Ha Long Bay,Vietnam,-,Beach,Adventure,4000,2,4,High,Oct-Apr,Mild,"Couples, Friends",Yes
+Hoi An,Vietnam,-,Heritage,Cultural,3000,3,5,Medium,Feb-Aug,Warm,"Couples, Solo",Yes
+Siem Reap,Cambodia,-,Heritage,Cultural,3000,3,5,Medium,Nov-Mar,Hot,"Solo, Friends",Yes
+Kuala Lumpur,Malaysia,-,City,Cultural,4500,3,5,High,May-Jul,Hot,"Family, Friends",Yes
+Langkawi,Malaysia,-,Beach,Relaxing,5000,4,6,Medium,Nov-Apr,Warm,"Couples, Family",Yes
+Colombo,Sri Lanka,-,City,Cultural,3000,3,5,Medium,Dec-Mar,Hot,"Family, Solo",Yes
+Sigiriya,Sri Lanka,-,Heritage,Adventure,3500,3,5,Low,Dec-Mar,Hot,"Solo, Friends",Yes
+Kathmandu,Nepal,-,Mountain,Adventure,2000,4,7,Medium,Sep-Nov,Mild,"Solo, Friends",Yes
+Pokhara,Nepal,-,Mountain,Adventure,2000,4,7,Medium,Sep-Nov,Mild,"Solo, Friends",Yes
+Thimphu,Bhutan,-,Mountain,Cultural,7000,5,8,Low,Mar-May,Cold,"Couples, Solo",Yes
+Paro,Bhutan,-,Mountain,Spiritual,7000,4,7,Low,Mar-May,Cold,"Couples, Solo",Yes
+Tokyo,Japan,-,City,Cultural,12000,5,8,High,Mar-May,Mild,"Friends, Couples",Yes
+Kyoto,Japan,-,Heritage,Cultural,11000,4,6,High,Mar-May,Mild,"Couples, Solo",Yes
+Osaka,Japan,-,City,Cultural,10000,3,5,High,Mar-May,Mild,"Friends, Family",Yes
+Seoul,South Korea,-,City,Cultural,8000,4,6,High,Apr-Jun,Mild,"Friends, Couples",Yes
+Jeju Island,South Korea,-,Beach,Relaxing,7000,3,5,Medium,Apr-Jun,Mild,"Couples, Family",Yes
+Beijing,China,-,Heritage,Cultural,7000,4,6,High,Apr-Jun,Mild,"Family, Solo",Yes
+Shanghai,China,-,City,Cultural,8000,3,5,High,Apr-Jun,Mild,"Friends, Solo",Yes
+Abu Dhabi,UAE,Abu Dhabi,City,Luxury,8500,3,5,High,Nov-Mar,Hot,"Family, Couples",Yes
+Muscat,Oman,-,City,Cultural,6000,3,5,Medium,Oct-Apr,Hot,"Family, Couples",Yes
+Doha,Qatar,-,City,Luxury,9000,3,5,Medium,Nov-Mar,Hot,"Family, Friends",Yes
+Petra,Jordan,-,Heritage,Adventure,5000,3,5,Medium,Mar-May,Moderate,"Solo, Friends",Yes
+Rome,Italy,-,Heritage,Cultural,12000,4,6,High,Apr-Jun,Mild,"Couples, Family",Yes
+Venice,Italy,-,Heritage,Luxury,14000,3,5,High,Apr-Jun,Mild,"Couples, Solo",Yes
+Barcelona,Spain,-,City,Cultural,11000,4,6,High,Apr-Jun,Warm,"Friends, Couples",Yes
+Amsterdam,Netherlands,-,City,Cultural,13000,3,5,Medium,Apr-Aug,Mild,"Friends, Solo",Yes
+Prague,Czech Republic,-,Heritage,Cultural,8000,3,5,Medium,Apr-Oct,Mild,"Couples, Friends",Yes
+Vienna,Austria,-,Heritage,Cultural,12000,3,5,Medium,Apr-Oct,Mild,"Couples, Solo",Yes
+Santorini,Greece,-,Beach,Luxury,15000,4,6,High,May-Sep,Warm,"Couples, Friends",Yes
+Athens,Greece,-,Heritage,Cultural,9000,3,5,Medium,Apr-Jun,Warm,"Family, Solo",Yes
+Zurich,Switzerland,-,City,Luxury,18000,3,5,Medium,Jun-Sep,Cold,"Couples, Solo",Yes
+Interlaken,Switzerland,-,Mountain,Adventure,16000,3,5,Medium,Jun-Sep,Cold,"Friends, Couples",Yes
+Reykjavik,Iceland,-,City,Adventure,16000,4,7,Low,Jun-Aug,Cold,"Solo, Friends",Yes
+Dubrovnik,Croatia,-,Beach,Cultural,10000,3,5,High,May-Sep,Warm,"Couples, Friends",Yes
+Lisbon,Portugal,-,City,Cultural,9000,3,5,Medium,Mar-May,Mild,"Solo, Friends",Yes
+London,UK,-,City,Cultural,16000,4,7,High,Jun-Aug,Mild,"Family, Friends",Yes
+New York,USA,New York,City,Cultural,18000,4,7,High,Apr-Jun,Mild,"Friends, Solo",Yes
+Los Angeles,USA,California,City,Cultural,17000,4,7,High,Apr-Oct,Warm,"Friends, Couples",Yes
+Cancun,Mexico,-,Beach,Relaxing,9000,4,7,High,Dec-Apr,Warm,"Friends, Couples",Yes
+Machu Picchu,Peru,-,Heritage,Adventure,7000,4,6,Medium,May-Sep,Mild,"Solo, Friends",Yes
+Rio de Janeiro,Brazil,-,Beach,Cultural,8000,4,7,High,Dec-Mar,Warm,"Friends, Couples",Yes
+Buenos Aires,Argentina,-,City,Cultural,6000,4,6,Medium,Sep-Nov,Mild,"Solo, Friends",Yes
+Cartagena,Colombia,-,Heritage,Relaxing,5000,3,5,Medium,Dec-Apr,Warm,"Couples, Friends",Yes
+Cape Town,South Africa,-,City,Adventure,7000,5,8,Medium,Nov-Mar,Mild,"Couples, Friends",Yes
+Marrakech,Morocco,-,Heritage,Cultural,5000,3,5,Medium,Mar-May,Hot,"Solo, Couples",Yes
+Cairo,Egypt,-,Heritage,Cultural,5000,3,5,High,Oct-Apr,Hot,"Family, Solo",Yes
+Zanzibar,Tanzania,-,Beach,Relaxing,7000,5,8,Low,Jun-Oct,Warm,"Couples, Friends",Yes
+Sydney,Australia,-,City,Cultural,14000,5,8,High,Sep-Nov,Warm,"Friends, Family",Yes
+Melbourne,Australia,-,City,Cultural,13000,4,6,Medium,Sep-Nov,Mild,"Friends, Solo",Yes
+Queenstown,New Zealand,-,Mountain,Adventure,14000,4,7,Medium,Dec-Feb,Mild,"Friends, Solo",Yes
