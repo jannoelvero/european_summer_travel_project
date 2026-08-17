@@ -1,0 +1,107 @@
+destination_name,country,state_region,destination_type,travel_style,avg_daily_budget_eur,min_recommended_days,max_recommended_days,crowd_level,best_travel_months,summer_suitability,recommended_for,june_avg_temp_c,june_precipitation_mm,june_weather,july_avg_temp_c,july_precipitation_mm,july_weather,august_avg_temp_c,august_precipitation_mm,august_weather,avg_3star_hotel_eur,median_3star_hotel_eur,min_3star_hotel_eur,max_3star_hotel_eur,hotel_sample_size
+Goa,India,Goa,Beach,Relaxing,27,3,5,High,Nov-Feb,Low,"Couples, Friends",25.23,452.7,"Warm, Rainy",24.07,516.46,"Warm, Rainy",23.8,407.03000000000003,"Warm, Rainy",33.12,26.0,6.0,95.0,17
+Manali,India,Himachal Pradesh,Mountain,Adventure,23,4,6,Medium,Oct-Feb,Low,"Solo, Friends",19.74,121.5,"Mild, Rainy",19.23,271.25,"Mild, Rainy",18.08,275.28000000000003,"Mild, Rainy",12.22,10.0,5.0,26.0,18
+Bali,Indonesia,,Beach,Relaxing,46,5,7,High,Apr-Oct,High,Couples,24.28,53.4,Warm,23.54,39.7,"Warm, Dry",23.45,23.9,"Warm, Dry",16.5,13.0,5.0,37.0,18
+Leh-Ladakh,India,Ladakh,Mountain,Adventure,32,6,10,Medium,Jun-Sep,High,"Solo, Friends",6.12,19.5,"Cold, Dry",10.18,31.3,"Mild, Dry",9.83,35.3,"Cold, Dry",33.53,34.0,13.0,88.0,17
+Dubai,UAE,Dubai,City,Luxury,73,3,5,High,Nov-Mar,Low,"Couples, Friends",33.09,3.5999999999999996,"Hot, Dry",35.03,0.9299999999999999,"Hot, Dry",35.41,0.9299999999999999,"Hot, Dry",47.5,43.5,34.0,68.0,10
+Kerala,India,Kerala,Beach,Relaxing,27,4,7,Medium,Sep-Mar,Low,"Couples, Family",26.51,438.59999999999997,"Warm, Rainy",25.64,402.69,"Warm, Rainy",25.48,314.96,"Warm, Rainy",38.89,24.0,11.0,170.0,18
+Paris,France,,City,Relaxing,91,4,6,High,Apr-Jun,Moderate,Couples,17.36,60.0,Mild,19.34,54.87,Mild,18.93,58.589999999999996,Mild,158.0,156.5,61.0,241.0,18
+Maldives,Maldives,,Beach,Luxury,110,3,5,Low,Nov-Apr,Low,Couples,28.48,206.7,"Hot, Rainy",27.93,181.97,"Hot, Rainy",27.72,164.60999999999999,"Hot, Rainy",116.06,74.5,34.0,412.0,18
+Rishikesh,India,Uttarakhand,Mountain,Adventure,18,2,4,Medium,Sep-Nov,Low,"Solo, Friends",32.38,159.0,"Hot, Rainy",28.93,381.3,"Hot, Rainy",27.13,363.63,"Hot, Rainy",28.22,23.0,8.0,80.0,18
+Singapore,Singapore,,City,Luxury,82,3,5,High,Feb-Apr,Low,"Couples, Family",27.59,163.5,"Hot, Rainy",27.14,174.22,"Hot, Rainy",27.09,172.98,"Hot, Rainy",89.89,84.0,43.0,203.0,18
+Shimla,India,Himachal Pradesh,Mountain,Relaxing,20,3,5,High,Oct-Feb,Low,"Couples, Family",30.25,139.5,"Hot, Rainy",27.66,280.55,"Hot, Rainy",25.72,282.40999999999997,"Warm, Rainy",56.2,25.0,12.0,482.0,15
+Darjeeling,India,West Bengal,Mountain,Relaxing,18,3,5,Medium,Mar-May,Low,"Couples, Solo",23.09,234.60000000000002,"Warm, Rainy",22.46,418.81,"Warm, Rainy",22.31,317.13,"Warm, Rainy",28.65,23.0,11.0,124.0,17
+Mussoorie,India,Uttarakhand,Mountain,Relaxing,21,2,4,High,Mar-Jun,Moderate,"Couples, Family",26.05,162.3,"Warm, Rainy",23.73,368.90000000000003,"Warm, Rainy",22.41,364.56,"Warm, Rainy",22.17,21.0,5.0,56.0,18
+Ooty,India,Tamil Nadu,Mountain,Relaxing,16,3,5,High,Oct-Jun,Moderate,"Couples, Family",23.56,121.2,"Warm, Rainy",22.84,125.24,"Warm, Rainy",22.82,109.12,"Warm, Rainy",23.71,22.0,13.0,43.0,17
+Coorg,India,Karnataka,Mountain,Relaxing,27,3,5,Medium,Oct-Mar,Low,"Couples, Family",23.5,688.2,"Warm, Rainy",22.68,774.38,"Warm, Rainy",22.57,580.63,"Warm, Rainy",33.07,29.0,11.0,84.0,15
+Spiti Valley,India,Himachal Pradesh,Mountain,Adventure,27,7,12,Low,Jun-Sep,High,"Solo, Friends",2.19,44.1,"Cold, Dry",5.88,100.4,"Cold, Rainy",5.33,109.4,"Cold, Rainy",40.8,27.0,24.0,97.0,5
+Auli,India,Uttarakhand,Mountain,Adventure,26,3,5,Low,Jan-Mar,Low,"Solo, Friends",13.48,117.0,"Mild, Rainy",13.9,261.95,"Mild, Rainy",13.25,237.46,"Mild, Rainy",48.94,71.0,4.0,101.0,18
+Kodaikanal,India,Tamil Nadu,Mountain,Relaxing,16,3,5,Medium,Oct-Mar,Low,"Couples, Family",24.29,111.3,"Warm, Rainy",23.63,110.98,"Warm, Rainy",23.56,111.91,"Warm, Rainy",35.25,32.5,12.0,100.0,16
+Munnar,India,Kerala,Mountain,Relaxing,23,3,5,Medium,Sep-Mar,Low,"Couples, Family",22.72,329.7,"Warm, Rainy",21.99,296.98,"Warm, Rainy",21.92,250.17000000000002,"Warm, Rainy",23.25,20.0,9.0,51.0,12
+Tawang,India,Arunachal Pradesh,Mountain,Adventure,23,5,8,Low,Apr-Oct,High,"Solo, Friends",13.0,191.1,"Mild, Rainy",13.67,225.1,"Mild, Rainy",13.56,166.5,"Mild, Rainy",24.8,25.0,20.0,28.0,5
+Andaman Islands,India,Andaman & Nicobar,Beach,Adventure,46,5,8,Medium,Oct-May,Low,"Couples, Friends",28.32,427.2,"Hot, Rainy",27.9,452.90999999999997,"Hot, Rainy",27.79,407.03000000000003,"Hot, Rainy",35.89,34.0,7.0,83.0,18
+Varkala,India,Kerala,Beach,Relaxing,18,3,5,Medium,Nov-Mar,Low,"Couples, Solo",26.84,249.00000000000003,"Warm, Rainy",25.96,188.48,"Warm, Rainy",25.92,162.13000000000002,"Warm, Rainy",27.12,25.5,10.0,48.0,16
+Pondicherry,India,Puducherry,Beach,Relaxing,18,3,5,Medium,Oct-Mar,Low,"Couples, Solo",30.04,48.6,"Hot, Dry",29.75,61.07,Hot,29.34,81.53,Hot,39.13,35.0,19.0,77.0,15
+Puri,India,Odisha,Beach,Spiritual,14,2,4,High,Oct-Mar,Low,"Couples, Family",29.92,207.0,"Hot, Rainy",28.48,339.14,"Hot, Rainy",28.08,336.65999999999997,"Hot, Rainy",21.78,18.0,8.0,50.0,18
+Diu,India,Diu,Beach,Relaxing,16,2,4,Low,Oct-Mar,Low,"Couples, Friends",29.38,164.4,"Hot, Rainy",28.34,292.33,"Hot, Rainy",27.51,217.0,"Hot, Rainy",58.0,25.5,16.0,212.0,8
+Tarkarli,India,Maharashtra,Beach,Adventure,18,3,5,Low,Oct-Mar,Low,"Couples, Friends",27.08,612.6,"Hot, Rainy",25.84,711.76,"Warm, Rainy",25.45,526.0699999999999,"Warm, Rainy",40.0,40.0,37.0,43.0,2
+Kovalam,India,Kerala,Beach,Relaxing,23,3,5,Medium,Sep-Mar,Low,"Couples, Solo",26.84,249.00000000000003,"Warm, Rainy",25.96,188.48,"Warm, Rainy",25.92,162.13000000000002,"Warm, Rainy",29.0,29.0,7.0,63.0,13
+Lakshadweep,India,Lakshadweep,Beach,Luxury,73,4,7,Low,Oct-May,Low,"Couples, Friends",28.64,481.5,"Hot, Rainy",27.94,427.48999999999995,"Hot, Rainy",27.65,278.38,"Hot, Rainy",,,,,0
+Agra,India,Uttar Pradesh,Heritage,Cultural,18,2,3,High,Oct-Mar,Low,"Couples, Family",36.64,69.3,Hot,32.3,184.76,"Hot, Rainy",29.97,181.04,"Hot, Rainy",19.56,18.0,7.0,45.0,18
+Jaipur,India,Rajasthan,Heritage,Cultural,23,3,5,High,Oct-Mar,Low,"Couples, Family",34.57,61.2,Hot,31.17,158.1,"Hot, Rainy",28.83,172.04999999999998,"Hot, Rainy",18.28,13.0,6.0,83.0,18
+Hampi,India,Karnataka,Heritage,Cultural,14,3,5,Low,Oct-Mar,Low,"Couples, Solo",26.87,72.0,Warm,25.84,87.42,Warm,25.49,91.45,Warm,33.0,33.0,33.0,33.0,1
+Udaipur,India,Rajasthan,Heritage,Luxury,32,3,5,Medium,Oct-Mar,Low,"Couples, Family",31.44,67.5,Hot,27.61,221.03,"Hot, Rainy",25.73,222.89000000000001,"Warm, Rainy",27.28,25.0,12.0,62.0,18
+Jodhpur,India,Rajasthan,Heritage,Cultural,18,2,4,Medium,Oct-Mar,Low,"Family, Solo",34.93,43.5,"Hot, Dry",32.39,103.23,"Hot, Rainy",30.17,111.60000000000001,"Hot, Rainy",26.67,23.0,12.0,54.0,15
+Mysore,India,Karnataka,Heritage,Cultural,18,2,4,High,Oct-Mar,Low,"Couples, Family",24.49,96.60000000000001,Warm,23.73,120.28,"Warm, Rainy",23.59,116.25,"Warm, Rainy",23.36,23.0,10.0,45.0,14
+Amritsar,India,Punjab,Heritage,Spiritual,14,2,3,High,Oct-Mar,Low,"Family, Solo",36.4,78.0,Hot,34.02,183.21,"Hot, Rainy",31.82,162.13000000000002,"Hot, Rainy",16.56,17.0,6.0,27.0,18
+Khajuraho,India,Madhya Pradesh,Heritage,Cultural,16,2,3,Low,Oct-Mar,Low,"Couples, Solo",34.97,117.30000000000001,"Hot, Rainy",29.79,299.46,"Hot, Rainy",28.19,267.53000000000003,"Hot, Rainy",16.29,17.0,3.0,40.0,14
+Ajanta-Ellora,India,Maharashtra,Heritage,Cultural,16,2,3,Medium,Oct-Mar,Low,"Family, Solo",29.63,142.79999999999998,"Hot, Rainy",26.43,199.95000000000002,"Warm, Rainy",25.38,186.0,"Warm, Rainy",82.0,92.0,7.0,140.0,17
+Pushkar,India,Rajasthan,Heritage,Spiritual,14,2,4,Medium,Oct-Mar,Low,"Solo, Friends",34.07,56.699999999999996,Hot,30.89,140.43,"Hot, Rainy",28.74,148.18,"Hot, Rainy",17.28,15.5,7.0,49.0,18
+Jim Corbett,India,Uttarakhand,Forest,Wildlife,32,3,5,Medium,Nov-Jun,Moderate,"Family, Friends",32.75,134.1,"Hot, Rainy",29.37,341.62,"Hot, Rainy",27.48,305.65999999999997,"Hot, Rainy",36.33,36.0,20.0,57.0,9
+Ranthambore,India,Rajasthan,Forest,Wildlife,37,3,5,Medium,Oct-Apr,Low,"Family, Friends",35.34,81.60000000000001,Hot,30.87,215.45000000000002,"Hot, Rainy",28.57,223.20000000000002,"Hot, Rainy",58.12,46.5,17.0,117.0,8
+Kaziranga,India,Assam,Forest,Wildlife,27,3,5,Low,Nov-Apr,Low,"Family, Solo",28.23,285.9,"Hot, Rainy",28.14,302.25,"Hot, Rainy",28.28,265.98,"Hot, Rainy",24.5,25.0,13.0,34.0,6
+Sundarbans,India,West Bengal,Forest,Adventure,23,3,5,Low,Sep-Mar,Low,"Solo, Friends",29.41,270.0,"Hot, Rainy",28.59,403.31,"Hot, Rainy",28.32,363.94,"Hot, Rainy",27.75,29.5,11.0,41.0,4
+Bandhavgarh,India,Madhya Pradesh,Forest,Wildlife,32,3,5,Low,Oct-Jun,Moderate,"Family, Friends",32.03,163.8,"Hot, Rainy",27.33,317.75,"Hot, Rainy",26.26,323.02,"Warm, Rainy",55.83,49.5,35.0,105.0,6
+Jaisalmer,India,Rajasthan,Desert,Adventure,23,3,5,Medium,Oct-Mar,Low,"Couples, Friends",35.98,25.2,"Hot, Dry",34.66,52.08,Hot,32.72,80.91,Hot,30.5,20.0,6.0,183.0,18
+Rann of Kutch,India,Gujarat,Desert,Cultural,18,2,4,Medium,Nov-Feb,Low,"Couples, Family",33.92,42.599999999999994,"Hot, Dry",31.46,147.56,"Hot, Rainy",29.71,157.48,"Hot, Rainy",44.0,44.0,44.0,44.0,1
+Mumbai,India,Maharashtra,City,Cultural,32,3,5,High,Nov-Feb,Low,"Solo, Friends",28.66,534.9,"Hot, Rainy",26.63,833.9,"Warm, Rainy",26.05,606.0500000000001,"Warm, Rainy",36.44,35.0,13.0,81.0,18
+Delhi,India,Delhi,City,Cultural,23,3,5,High,Oct-Mar,Low,"Couples, Family",35.88,80.4,Hot,32.27,217.0,"Hot, Rainy",29.79,202.74,"Hot, Rainy",40.0,33.0,13.0,135.0,18
+Bangalore,India,Karnataka,City,Relaxing,27,2,4,High,All Year,High,"Solo, Friends",24.28,76.2,Warm,23.54,99.8,Warm,23.31,112.5,"Warm, Rainy",22.06,15.0,7.0,71.0,18
+Kolkata,India,West Bengal,City,Cultural,18,2,4,High,Oct-Mar,Low,"Family, Solo",29.9,230.70000000000002,"Hot, Rainy",28.67,332.63,"Hot, Rainy",28.24,308.45,"Hot, Rainy",29.22,28.5,16.0,51.0,18
+Hyderabad,India,Telangana,City,Cultural,23,2,4,High,Oct-Mar,Low,"Family, Friends",28.84,108.0,"Hot, Rainy",26.52,168.64000000000001,"Warm, Rainy",25.53,190.34,"Warm, Rainy",27.06,15.0,8.0,68.0,18
+Bangkok,Thailand,,City,Cultural,37,4,7,High,Nov-Apr,Low,"Solo, Friends",28.4,165.0,"Hot, Rainy",27.81,168.64000000000001,"Hot, Rainy",27.61,181.35,"Hot, Rainy",26.56,24.5,7.0,53.0,18
+Phuket,Thailand,,Beach,Relaxing,46,5,8,High,Nov-Apr,Low,"Couples, Friends",28.14,281.09999999999997,"Hot, Rainy",27.85,263.5,"Hot, Rainy",27.72,309.69,"Hot, Rainy",20.28,18.0,9.0,32.0,18
+Chiang Mai,Thailand,,City,Cultural,27,4,6,Medium,Nov-Apr,Low,"Solo, Friends",24.98,141.3,"Warm, Rainy",24.34,177.94,"Warm, Rainy",23.81,237.15,"Warm, Rainy",16.72,14.5,8.0,32.0,18
+Krabi,Thailand,,Beach,Adventure,41,4,7,Medium,Nov-Apr,Low,"Couples, Friends",26.27,228.6,"Warm, Rainy",25.93,230.64000000000001,"Warm, Rainy",25.87,246.45000000000002,"Warm, Rainy",31.44,26.0,15.0,78.0,18
+Ho Chi Minh City,Vietnam,,City,Cultural,27,3,5,High,Dec-Apr,Low,"Solo, Friends",27.44,212.10000000000002,"Hot, Rainy",26.72,207.07999999999998,"Warm, Rainy",26.62,190.96,"Warm, Rainy",16.17,14.5,8.0,32.0,18
+Hanoi,Vietnam,,City,Cultural,23,3,5,Medium,Oct-Apr,Low,"Solo, Friends",28.47,201.3,"Hot, Rainy",28.35,299.77,"Hot, Rainy",27.89,321.78000000000003,"Hot, Rainy",17.94,17.0,7.0,50.0,18
+Ha Long Bay,Vietnam,,Beach,Adventure,37,2,4,High,Oct-Apr,Low,"Couples, Friends",28.24,213.0,"Hot, Rainy",28.25,301.63,"Hot, Rainy",27.99,337.59000000000003,"Hot, Rainy",19.29,18.5,7.0,45.0,14
+Hoi An,Vietnam,,Heritage,Cultural,27,3,5,Medium,Feb-Aug,High,"Couples, Solo",28.5,71.4,Hot,28.36,102.0,"Hot, Rainy",28.21,167.1,"Hot, Rainy",19.72,20.0,11.0,38.0,18
+Siem Reap,Cambodia,,Heritage,Cultural,27,3,5,Medium,Nov-Mar,Low,"Solo, Friends",28.04,167.7,"Hot, Rainy",27.2,197.16,"Hot, Rainy",27.07,195.29999999999998,"Hot, Rainy",22.19,20.5,10.0,71.0,16
+Kuala Lumpur,Malaysia,,City,Cultural,41,3,5,High,May-Jul,Moderate,"Family, Friends",25.77,154.8,"Warm, Rainy",25.33,168.95000000000002,"Warm, Rainy",25.38,183.82999999999998,"Warm, Rainy",25.28,26.5,13.0,52.0,18
+Langkawi,Malaysia,,Beach,Relaxing,46,4,6,Medium,Nov-Apr,Low,"Couples, Family",28.09,175.8,"Hot, Rainy",27.72,193.75,"Hot, Rainy",27.65,225.36999999999998,"Hot, Rainy",32.0,29.0,11.0,61.0,6
+Colombo,Sri Lanka,,City,Cultural,27,3,5,Medium,Dec-Mar,Low,"Family, Solo",26.65,143.4,"Warm, Rainy",26.12,98.89,Warm,26.1,112.84,"Warm, Rainy",32.22,29.5,17.0,58.0,18
+Sigiriya,Sri Lanka,,Heritage,Adventure,32,3,5,Low,Dec-Mar,Low,"Solo, Friends",27.19,41.699999999999996,"Hot, Dry",27.17,38.44,"Hot, Dry",27.33,54.87,Hot,37.83,26.0,10.0,105.0,18
+Kathmandu,Nepal,,Mountain,Adventure,18,4,7,Medium,Sep-Nov,Low,"Solo, Friends",24.75,170.39999999999998,"Warm, Rainy",23.27,280.23999999999995,"Warm, Rainy",22.77,238.39000000000001,"Warm, Rainy",17.94,13.0,5.0,61.0,18
+Pokhara,Nepal,,Mountain,Adventure,18,4,7,Medium,Sep-Nov,Low,"Solo, Friends",25.2,245.39999999999998,"Warm, Rainy",23.44,416.33,"Warm, Rainy",22.91,305.65999999999997,"Warm, Rainy",25.06,20.0,7.0,85.0,18
+Thimphu,Bhutan,,Mountain,Cultural,64,5,8,Low,Mar-May,Low,"Couples, Solo",12.05,152.7,"Mild, Rainy",12.61,258.84999999999997,"Mild, Rainy",12.32,206.46,"Mild, Rainy",40.41,35.0,22.0,76.0,17
+Paro,Bhutan,,Mountain,Spiritual,64,4,7,Low,Mar-May,Low,"Couples, Solo",12.05,152.7,"Mild, Rainy",12.61,258.84999999999997,"Mild, Rainy",12.32,206.46,"Mild, Rainy",37.0,39.0,23.0,54.0,8
+Tokyo,Japan,,City,Cultural,110,5,8,High,Mar-May,Low,"Couples, Friends",21.77,185.1,"Warm, Rainy",25.54,152.52,"Warm, Rainy",26.86,134.23,"Warm, Rainy",48.61,45.5,31.0,83.0,18
+Kyoto,Japan,,Heritage,Cultural,100,4,6,High,Mar-May,Low,"Couples, Solo",20.78,177.6,"Warm, Rainy",24.87,210.18,"Warm, Rainy",25.69,149.10999999999999,"Warm, Rainy",39.83,38.0,18.0,72.0,18
+Osaka,Japan,,City,Cultural,91,3,5,High,Mar-May,Low,"Family, Friends",21.12,212.7,"Warm, Rainy",25.1,220.41,"Warm, Rainy",25.86,177.94,"Warm, Rainy",30.06,27.5,16.0,44.0,18
+Seoul,South Korea,,City,Cultural,73,4,6,High,Apr-Jun,Moderate,"Couples, Friends",20.85,116.10000000000001,"Warm, Rainy",24.03,360.53000000000003,"Warm, Rainy",24.9,260.40000000000003,"Warm, Rainy",53.56,49.5,28.0,124.0,18
+Jeju Island,South Korea,,Beach,Relaxing,64,3,5,Medium,Apr-Jun,Moderate,"Couples, Family",20.55,192.0,"Warm, Rainy",24.76,240.25,"Warm, Rainy",26.83,261.33,"Warm, Rainy",47.62,33.0,23.0,214.0,16
+Beijing,China,,Heritage,Cultural,64,4,6,High,Apr-Jun,Moderate,"Family, Solo",24.79,84.0,Warm,26.55,151.28,"Warm, Rainy",25.0,108.5,"Warm, Rainy",36.61,32.0,14.0,66.0,18
+Shanghai,China,,City,Cultural,73,3,5,High,Apr-Jun,Moderate,"Solo, Friends",24.47,195.29999999999998,"Warm, Rainy",28.47,147.56,"Hot, Rainy",28.49,172.67000000000002,"Hot, Rainy",36.44,33.5,12.0,66.0,18
+Abu Dhabi,UAE,Abu Dhabi,City,Luxury,78,3,5,High,Nov-Mar,Low,"Couples, Family",32.84,3.0,"Hot, Dry",34.72,0.62,"Hot, Dry",35.25,0.9299999999999999,"Hot, Dry",67.22,63.0,41.0,122.0,18
+Muscat,Oman,,City,Cultural,55,3,5,Medium,Oct-Apr,Low,"Couples, Family",34.18,12.299999999999999,"Hot, Dry",33.84,8.06,"Hot, Dry",32.73,5.89,"Hot, Dry",39.56,35.0,20.0,83.0,18
+Doha,Qatar,,City,Luxury,82,3,5,Medium,Nov-Mar,Low,"Family, Friends",34.45,0.0,"Hot, Dry",36.14,0.0,"Hot, Dry",36.3,0.31,"Hot, Dry",42.5,28.0,19.0,260.0,18
+Petra,Jordan,,Heritage,Adventure,46,3,5,Medium,Mar-May,Low,"Solo, Friends",22.93,0.0,"Warm, Dry",24.64,0.0,"Warm, Dry",24.53,0.31,"Warm, Dry",60.5,49.5,13.0,198.0,16
+Rome,Italy,,Heritage,Cultural,110,4,6,High,Apr-Jun,Moderate,"Couples, Family",22.78,34.199999999999996,"Warm, Dry",26.0,25.73,"Warm, Dry",26.15,26.349999999999998,"Warm, Dry",81.33,82.0,57.0,107.0,18
+Venice,Italy,,Heritage,Luxury,128,3,5,High,Apr-Jun,Moderate,"Couples, Solo",22.83,72.0,Warm,25.43,66.03,Warm,25.23,79.98,Warm,104.89,108.0,48.0,193.0,18
+Barcelona,Spain,,City,Cultural,100,4,6,High,Apr-Jun,Moderate,"Couples, Friends",22.06,27.3,"Warm, Dry",24.67,27.900000000000002,"Warm, Dry",24.55,40.61,"Warm, Dry",153.56,153.5,114.0,198.0,18
+Amsterdam,Netherlands,,City,Cultural,119,3,5,Medium,Apr-Aug,High,"Solo, Friends",15.8,63.3,Mild,17.93,80.9,Mild,17.97,89.6,Mild,131.56,126.5,84.0,189.0,18
+Prague,Czech Republic,,Heritage,Cultural,73,3,5,Medium,Apr-Oct,High,"Couples, Friends",17.87,78.3,Mild,20.06,79.4,Warm,19.53,80.6,Mild,130.67,115.0,95.0,189.0,6
+Vienna,Austria,,Heritage,Cultural,110,3,5,Medium,Apr-Oct,High,"Couples, Solo",18.81,90.6,Mild,20.9,88.0,Warm,20.41,86.5,Warm,96.78,97.0,51.0,149.0,18
+Santorini,Greece,,Beach,Luxury,137,4,6,High,May-Sep,High,"Couples, Friends",23.33,5.1,"Warm, Dry",25.24,2.2,"Warm, Dry",25.77,1.9,"Warm, Dry",141.94,117.5,61.0,337.0,18
+Athens,Greece,,Heritage,Cultural,82,3,5,Medium,Apr-Jun,Moderate,"Family, Solo",24.87,19.5,"Warm, Dry",27.52,11.47,"Hot, Dry",27.41,8.06,"Hot, Dry",67.89,59.5,39.0,148.0,18
+Zurich,Switzerland,,City,Luxury,164,3,5,Medium,Jun-Sep,High,"Couples, Solo",17.14,138.9,"Mild, Rainy",18.71,143.8,"Mild, Rainy",18.24,146.3,"Mild, Rainy",206.41,212.0,84.0,300.0,17
+Interlaken,Switzerland,,Mountain,Adventure,146,3,5,Medium,Jun-Sep,High,"Couples, Friends",10.41,150.9,"Mild, Rainy",12.1,147.9,"Mild, Rainy",11.71,164.6,"Mild, Rainy",313.0,313.0,311.0,315.0,2
+Reykjavik,Iceland,,City,Adventure,146,4,7,Low,Jun-Aug,High,"Solo, Friends",9.34,83.1,Cold,11.1,98.6,Mild,10.49,120.6,"Mild, Rainy",144.67,142.5,79.0,214.0,18
+Dubrovnik,Croatia,,Beach,Cultural,91,3,5,High,May-Sep,High,"Couples, Friends",22.46,57.6,Warm,25.43,34.7,"Warm, Dry",25.85,37.8,"Warm, Dry",113.94,108.0,65.0,206.0,16
+Lisbon,Portugal,,City,Cultural,82,3,5,Medium,Mar-May,Low,"Solo, Friends",18.85,10.799999999999999,"Mild, Dry",19.9,3.41,"Mild, Dry",20.47,5.89,"Warm, Dry",108.89,104.5,59.0,180.0,18
+London,UK,,City,Cultural,146,4,7,High,Jun-Aug,High,"Family, Friends",15.48,55.8,Mild,17.63,59.5,Mild,17.31,65.7,Mild,90.39,90.0,23.0,147.0,18
+New York,USA,New York,City,Cultural,164,4,7,High,Apr-Jun,Moderate,"Solo, Friends",19.87,114.6,"Mild, Rainy",23.71,113.77,"Warm, Rainy",23.69,113.77,"Warm, Rainy",178.06,142.5,41.0,327.0,18
+Los Angeles,USA,California,City,Cultural,155,4,7,High,Apr-Oct,High,"Couples, Friends",20.35,0.6,"Warm, Dry",23.41,2.2,"Warm, Dry",23.88,0.9,"Warm, Dry",105.61,112.0,65.0,164.0,18
+Cancun,Mexico,,Beach,Relaxing,82,4,7,High,Dec-Apr,Low,"Couples, Friends",27.78,180.6,"Hot, Rainy",28.07,88.97,Hot,28.41,114.39,"Hot, Rainy",74.78,77.5,27.0,165.0,18
+Machu Picchu,Peru,,Heritage,Adventure,64,4,6,Medium,May-Sep,High,"Solo, Friends",12.95,4.8,"Mild, Dry",12.8,11.5,"Mild, Dry",13.51,9.9,"Mild, Dry",80.27,69.0,32.0,204.0,15
+Rio de Janeiro,Brazil,,Beach,Cultural,73,4,7,High,Dec-Mar,Low,"Couples, Friends",21.51,49.199999999999996,"Warm, Dry",20.95,44.64,"Warm, Dry",21.25,41.85,"Warm, Dry",64.29,61.0,31.0,121.0,17
+Buenos Aires,Argentina,,City,Cultural,55,4,6,Medium,Sep-Nov,Low,"Solo, Friends",12.23,53.7,Mild,11.09,71.61,Mild,12.54,70.67999999999999,Mild,40.83,39.0,26.0,56.0,18
+Cartagena,Colombia,,Heritage,Relaxing,46,3,5,Medium,Dec-Apr,Low,"Couples, Friends",28.66,135.29999999999998,"Hot, Rainy",28.56,159.65,"Hot, Rainy",28.54,159.96,"Hot, Rainy",58.89,54.5,33.0,119.0,18
+Cape Town,South Africa,,City,Adventure,64,5,8,Medium,Nov-Mar,Low,"Couples, Friends",15.09,90.89999999999999,Mild,14.44,81.22,Mild,14.3,76.26,Mild,68.38,65.5,27.0,188.0,16
+Marrakech,Morocco,,Heritage,Cultural,46,3,5,Medium,Mar-May,Low,"Couples, Solo",24.45,3.9000000000000004,"Warm, Dry",28.78,7.13,"Hot, Dry",28.92,6.82,"Hot, Dry",45.39,45.5,24.0,63.0,18
+Cairo,Egypt,,Heritage,Cultural,46,3,5,High,Oct-Apr,Low,"Family, Solo",28.53,0.3,"Hot, Dry",29.95,0.31,"Hot, Dry",29.9,0.0,"Hot, Dry",35.0,34.0,6.0,65.0,18
+Zanzibar,Tanzania,,Beach,Relaxing,64,5,8,Low,Jun-Oct,High,"Couples, Friends",26.19,28.8,"Warm, Dry",25.49,13.0,"Warm, Dry",25.46,13.6,"Warm, Dry",69.72,69.5,18.0,154.0,18
+Sydney,Australia,,City,Cultural,128,5,8,High,Sep-Nov,Low,"Family, Friends",15.05,86.7,Mild,14.0,44.33,"Mild, Dry",14.47,46.5,"Mild, Dry",61.78,57.0,18.0,103.0,18
+Melbourne,Australia,,City,Cultural,119,4,6,Medium,Sep-Nov,Low,"Solo, Friends",10.31,64.5,Mild,9.49,63.55,Cold,9.89,69.75,Cold,55.56,57.0,35.0,76.0,18
+Queenstown,New Zealand,,Mountain,Adventure,128,4,7,Medium,Dec-Feb,Low,"Solo, Friends",0.68,102.6,"Cold, Rainy",0.0,96.10000000000001,Cold,1.35,89.28,Cold,159.12,130.5,65.0,289.0,8
